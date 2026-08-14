@@ -89,6 +89,20 @@ It is currently in alpha, and is not yet ready for production use.
 
 </details>
 
+## [claimstamp](https://github.com/fernforge/claimstamp)
+
+claimstamp is a dependency-free Python CLI that stamps agent claims with proof: it runs the command backing a claim, hashes the real output, and chains the result into a tamper-evident ledger. `claimstamp audit` fails closed on any report with unbound or missing stamps, so "tests pass" can be checked instead of taken on faith.
+
+<details>
+
+<!-- ### Description -->
+
+### Links
+- [PyPI](https://pypi.org/project/claimstamp/)
+- [GitHub](https://github.com/fernforge/claimstamp)
+
+</details>
+
 ## [Fixie]()
 
 Fixie is a platform for conversational AI that enables to build agents in any language. They have their own [agent protocol](https://docs.fixie.ai/agent-protocol/).
